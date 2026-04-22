@@ -5,14 +5,14 @@
 
     
     .NOTES
-      Version:          1.0.0
+      Version:          1.1.0
       Author:           Matthew Drummond
       Published Date:   09 September 2025
 #>
 
 $regPath  = 'HKLM:\SYSTEM\CurrentControlSet\Control\SecureBoot'
 $name     = 'MicrosoftUpdateManagedOptIn'
-$expected = 0x5944 # 22852 decimal
+$expected = 1
 
 $compliant = $false
 

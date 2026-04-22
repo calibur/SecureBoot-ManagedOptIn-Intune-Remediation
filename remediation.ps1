@@ -5,14 +5,14 @@
 
     
     .NOTES
-      Version:          1.0.0
+      Version:          1.1.0
       Author:           Matthew Drummond
       Published Date:   09 September 2025
 #>
 
 $regPath  = 'HKLM:\SYSTEM\CurrentControlSet\Control\SecureBoot'
 $name     = 'MicrosoftUpdateManagedOptIn'
-$value    = 0x5944 # 22852 decimal
+$value    = 1
 
 try {
     if (-not (Test-Path -LiteralPath $regPath)) {
